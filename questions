@@ -1,0 +1,51 @@
+Steps to be Completed
+Step 1: Define the Target
+Create a Static Custom Group named YourName-Critical-Finance-Group containing:
+
+1  systems (manually chosen or placeholder systems) from India and US offices
+
+Must include any one of Windows 10 or 11 systems 
+
+Step 2: Configure Patch Approval Policy
+Create a new Patch Approval Policy:
+
+Name: YourName-CriticalPatchPolicy
+
+Auto-approve only critical and security updates
+
+Enable email notification to admin@test.com  (mock)
+
+Step 3: Test Group Configuration (Pilot)
+Create another Custom Group named YourName-PilotGroup
+
+Include 1 test systems (Windows 11)
+
+Configure a test deployment policy:
+
+Patch deployment during business hours
+
+Reboot only if no user is logged in
+
+Step 4: Create a Patch Deployment Task
+Create a Deployment Task:
+
+Name: YourName-Deploy-CVE4321
+
+Apply to: YourName-Critical-Finance-Group
+
+Use YourName-CriticalPatchPolicy and test it first on YourName-PilotGroup
+
+Select only patches related to CVE-2025-4321 (or select any mock patches for Office, Adobe etc)
+
+Configure deployment window: 2:00 AM - 5:00 AM local time
+
+Step 6: Post-Deployment Report Configuration
+Set up a custom report:
+
+Filter for patches related to CVE-2025-4321 r select any mock patches for Office, Adobe etc)
+
+Systems with status "Yet to be deployed"
+
+Name the report: YourName-CVE4321-PatchStatus
+
+I have added the document in the salman.docx 
